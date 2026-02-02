@@ -1,0 +1,33 @@
+.panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.input-ms {
+  border-radius: 5px;
+  padding: 5px 10px;
+  border: none;
+  background-color: #4f108b;
+  color: white;
+  margin-right: 10px;
+}
+
+.button {
+  background-color: #4f108b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 15px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.score {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+  color: white;
+}

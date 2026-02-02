@@ -1,0 +1,17 @@
+.field {
+  display: grid;
+  grid-template-columns: repeat(10, 40px);
+  gap: 4px;
+}
+
+.cell {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  border-radius: 4px;
+
+  &.blue { background: #0982e5; }
+  &.yellow { background: #ffe819; }
+  &.green { background: #238f27; }
+  &.red { background: #db2417; }
+}

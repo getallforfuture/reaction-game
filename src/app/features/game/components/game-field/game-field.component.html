@@ -1,0 +1,8 @@
+<div class="field">
+  <div
+    *ngFor="let cell of cells"
+    class="cell"
+    [ngClass]="cell.state"
+    (click)="cellClick.emit(cell)">
+  </div>
+</div>

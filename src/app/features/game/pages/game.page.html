@@ -1,0 +1,21 @@
+<div class="panel">
+  <input class="input-ms" type="number" [(ngModel)]="timeMs" min="100" />
+  <div class="actions">
+    <button class="button"(click)="start()">Start</button>
+    <button class="button" (click)="reset()">Reset</button>
+  </div>
+</div>
+
+<div class="score">
+  Player: {{ playerScore$ | async }} |
+  Computer: {{ computerScore$ | async }}
+</div>
+
+<app-game-field
+  [cells]="(cells$ | async)!"
+  (cellClick)="click($event)">
+</app-game-field>
+
+<app-modal *ngIf="showModal()" (close)="closeModal()">
+  {{ winner() }}
+</app-modal>
